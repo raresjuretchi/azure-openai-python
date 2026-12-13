@@ -74,7 +74,7 @@ The tests fake the client, so they run offline without an Azure subscription.
 A scheduled workflow checks the pinned dependencies once a week at a random time, bumps them when the tests still pass and records the result in [MAINTENANCE.md](MAINTENANCE.md).
 
 <!-- maintenance:start -->
-**Last maintenance:** 2026-12-04 · Updated openai 3.58.0 → 3.63.0, azure-identity 1.27.0 → 1.27.1 · tests ✅ 10 passed
+**Last maintenance:** 2026-12-13 · Updated openai 3.63.0 → 3.68.0 · tests ✅ 10 passed
 <!-- maintenance:end -->
 
 ## License
